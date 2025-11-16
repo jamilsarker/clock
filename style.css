@@ -1,0 +1,61 @@
+body {
+    display: flex; /* পেজে সবকিছু flex দিয়ে সাজানো */
+    justify-content: center; /* মাঝখানে horizontally */
+    align-items: center; /* মাঝখানে vertically */
+    height: 100vh; /* পুরো স্ক্রিন হাইট */
+    background: #f0f0f0; /* হালকা ব্যাকগ্রাউন্ড */
+    margin: 0; /* ডিফল্ট মার্জিন বাদ */
+}
+
+.clock {
+    width: 300px; /* ঘড়ির প্রস্থ */
+    height: 300px; /* ঘড়ির উচ্চতা */
+    border: 20px solid black; /* ঘড়ির বর্ডার */
+    border-radius: 50%; /* গোল আকৃতি */
+    position: relative; /* ভিতরের জিনিস relative হবে */
+    padding: 20px; /* ভেতরে কিছু জায়গা */
+    box-shadow: 0 0 20px rgba(0,0,0,0.2); /* হালকা ছায়া */
+    background: white; /* সাদা ব্যাকগ্রাউন্ড */
+}
+
+.clock-face {
+    position: relative; /* ভিতরের আইটেমগুলোর অবস্থান নিয়ন্ত্রণ */
+    width: 100%; 
+    height: 100%;
+    transform: translateY(-3px); /* হাত গুলো ঠিকভাবে বসানোর জন্য সামান্য উপরে তোলা */
+}
+
+.hand {
+    width: 50%; /* প্রতিটি হাত ঘড়ির অর্ধেক পর্যন্ত যাবে */
+    background: black; /* হাতের রং কালো */
+    position: absolute; /* স্বাধীনভাবে চলবে */
+    top: 50%; /* মাঝ থেকে শুরু হবে */
+    transform-origin: 100%; /* ডান দিক থেকে ঘুরবে */
+    transform: rotate(90deg); /* প্রথমে 90 ডিগ্রি ঘুরিয়ে রাখা */
+    transition: all 0.05s; /* মসৃণ মোভমেন্ট */
+    transition-timing-function: cubic-bezier(0.1, 2.7, 0.58, 1); /* motion smooth */
+}
+
+.hour-hand { height: 6px; } /* ঘণ্টার কাঁটা মোটা */
+.minute-hand { height: 4px; } /* মিনিটের কাঁটা মাঝারি */
+.second-hand { height: 2px; background: red; } /* সেকেন্ডের কাঁটা লাল */
+
+.number {
+    position: absolute; /* নির্দিষ্ট স্থানে বসানো */
+    font-size: 24px; /* সংখ্যা বড় */
+    transform: translate(-50%, -50%); /* সংখ্যা center align */
+}
+
+/* আলাদা আলাদা নম্বর অবস্থান */
+.number1  { top: 20%; left: 85%; }
+.number2  { top: 35%; left: 92%; }
+.number3  { top: 50%; left: 97%; }
+.number4  { top: 65%; left: 92%; }
+.number5  { top: 80%; left: 85%; }
+.number6  { top: 85%; left: 50%; }
+.number7  { top: 80%; left: 15%; }
+.number8  { top: 65%; left: 8%; }
+.number9  { top: 50%; left: 3%; }
+.number10 { top: 35%; left: 8%; }
+.number11 { top: 20%; left: 15%; }
+.number12 { top: 15%; left: 50%; }

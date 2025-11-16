@@ -1,0 +1,39 @@
+<!DOCTYPE html> <!-- ডকুমেন্টটি HTML5 বলে জানাচ্ছে -->
+<html lang="en"> <!-- ভাষা ইংরেজি -->
+<head>
+    <meta charset="UTF-8"> <!-- টেক্সট এনকোডিং UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- মোবাইলে রেসপনসিভ -->
+    <title>Analog Clock</title> <!-- ওয়েবপেজের টাইটেল -->
+    <link rel="stylesheet" href="style.css"> <!-- আলাদা CSS ফাইল লিংক করা -->
+</head>
+
+<body> <!-- মূল বডি শুরু -->
+
+    <div class="clock"> <!-- ঘড়ির মূল বাক্স -->
+        <div class="clock-face"> <!-- ঘড়ির ভিতরের অংশ -->
+
+            <!-- ঘড়ির সংখ্যা গুলো -->
+            <div class="number number1">1</div>
+            <div class="number number2">2</div>
+            <div class="number number3">3</div>
+            <div class="number number4">4</div>
+            <div class="number number5">5</div>
+            <div class="number number6">6</div>
+            <div class="number number7">7</div>
+            <div class="number number8">8</div>
+            <div class="number number9">9</div>
+            <div class="number number10">10</div>
+            <div class="number number11">11</div>
+            <div class="number number12">12</div>
+
+            <!-- ঘড়ির তিনটা হাত -->
+            <div class="hand hour-hand" id="hour-hand"></div> <!-- ঘণ্টার কাঁটা -->
+            <div class="hand minute-hand" id="minute-hand"></div> <!-- মিনিটের কাঁটা -->
+            <div class="hand second-hand" id="second-hand"></div> <!-- সেকেন্ডের কাঁটা -->
+
+        </div>
+    </div>
+
+    <script src="script.js"></script> <!-- আলাদা JS ফাইল লিংক -->
+</body>
+</html>
